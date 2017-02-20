@@ -18,7 +18,7 @@ SIID jobs task
 *    Replace number input with a time-input. Poll interval not user friendly in current form (type in number of milliseconds). Either make my own time-input or use one of the less difficult Jquery ones
 *    Figure out how to override device deletion to update the gateway list of associated devices on device deletion, or have the gateway's list update when anything discovers one of those devices do not exist anymore
 *    Enable the plugin tab's "Done" and "Delete" buttons for gateway and non-gateway devices
-*    Change gateway device tab page so all options are there, but display or hide depending on selection of device type
+~~*    Change gateway device tab page so all options are there, but display or hide depending on selection of device type~~
 *    Add a gateway selection selectbox to the device tab (rather than user type in the device ID), on selection, remove the device from the old gateway's devicelist if the old gateway exists and add it to the new gateway.  (also with this, do not delete orphaned devices when we delete the gateway, want to leave it open to add these orphaned devices to a different gateway)
 *    Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)
 
