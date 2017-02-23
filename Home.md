@@ -16,7 +16,7 @@ SIID jobs task
 
 *    **UI and controlls**
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
-*    Clean up UI, make sure all the UI elements update appropriately when changed
+*    ~~Clean up UI, make sure all the UI elements update appropriately when changed~~
 *    Replace number input with a time-input. Poll interval not user friendly in current form (type in number of milliseconds). Either make my own time-input or use one of the less difficult Jquery ones
 *    ~~Figure out how to override device deletion to update the gateway list of associated devices on device deletion, or **have the gateway's list update when anything discovers one of those devices do not exist anymore**~~
 *    ~~Enable the plugin tab's "Done" and "Delete" buttons for gateway and non-gateway devices~~
