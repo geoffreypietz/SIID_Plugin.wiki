@@ -30,6 +30,7 @@ SIID jobs task
 *    Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)
 
 *    **Backend and API**
+*    Seems like modbus polling is not just a ping. Seems also like it connects on the port and scans the registers for modbus devices from the device itself
 *    implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere
 *    Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own
 *    Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device
