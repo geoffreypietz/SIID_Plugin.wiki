@@ -15,6 +15,7 @@ SIID jobs task
 **Modbus**
 
 *    **UI and controlls**
+*    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
 *    ~~Clean up UI, make sure all the UI elements update appropriately when changed~~
 *    Replace number input with a time-input. Poll interval not user friendly in current form (type in number of milliseconds). Either make my own time-input or use one of the less difficult Jquery ones
