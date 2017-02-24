@@ -15,6 +15,7 @@ SIID jobs task
 **Modbus**
 
 *    **UI and controlls**
+*    When a device is polled, seems to create a read/write status option on OLD MODBUS, do this on NEW MODBUS
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
 *    ~~Clean up UI, make sure all the UI elements update appropriately when changed~~
