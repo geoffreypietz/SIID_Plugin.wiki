@@ -2,7 +2,8 @@ SIID jobs task
 
 
 **Main Plugin**
-
+*    Test and confirm plugin works on Linux even with whatever extra libraries we're adding
+*    Build plugin main parts of the plugin (Change lots from the example plugin code)
 *    Add support for multiple instances (licence, instance specific settings, instance specific device list)
 *    Store list of plugin associated devices with plugin
 *    Add SIID graphics
@@ -15,6 +16,7 @@ SIID jobs task
 **Modbus**
 
 *    **UI and controlls**
+*    Add all modbus register datatypes (Design doc says should support ALL types, these are:
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
 *    Update images on main SIID page modbus device tab.
 *    Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.
