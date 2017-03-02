@@ -14,6 +14,8 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    Add SIID graphics
 *    Answer question: Do we want to be able to have multiple instances of the plugin with same API selected? should they be able to see all the devices of that API or should devices be linked to the instance (so modbus plugin 1 sees only devices made by that plugin and not devices made by modbus plugin 2)?
 
+*   Scratchpad convention: $(DeviceID) so $(155) for device 155 is the RawValue of device 155 (raw value is stored in the SIIDKey query string of the Plugin Extra data under the key "RawValue"
+*    And #(DeviceID) is Processed value, able to chain together scratchpads
 
 **Bacnet**
 
