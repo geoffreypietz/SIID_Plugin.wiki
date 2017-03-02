@@ -3,6 +3,7 @@ SIID jobs task
 PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 
 **Main Plugin**
+*    Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv
 *    Add licence algorithm / hash/whatever to generate valid licence and check if a licence is valid
 *    OR contact homeseer to have them do the licence and such through their store (Think I remember a link)
 *    Add a global scratchpad interface, able to take raw or scratchpad values from any associated devices and do math on them
