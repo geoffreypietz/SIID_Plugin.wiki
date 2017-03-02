@@ -1,7 +1,12 @@
 SIID jobs task
 
+PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 
 **Main Plugin**
+*    Add licence algorithm / hash/whatever to generate valid licence and check if a licence is valid
+*    OR contact homeseer to have them do the licence and such through their store (Think I remember a link)
+*    Add a global scratchpad interface, able to take raw or scratchpad values from any associated devices and do math on them
+*    Speak to Kevin about what is required to allow the app to access these data values and scratchpad values (Possibly making 2 new devices per existing device (raw and scratchpad) whose values are these raw or processed data. May also involve making a device to hold the accumulator thing
 *    Test and confirm plugin works on Linux even with whatever extra libraries we're adding
 *    Build plugin main parts of the plugin (Change lots from the example plugin code)
 *    Add support for multiple instances (licence, instance specific settings, instance specific device list)
@@ -18,6 +23,7 @@ SIID jobs task
 *    **UI and controlls**
 *    Add all modbus register datatypes (Design doc says should support ALL types, these are:
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
+*    Scratchpad should have a device level, a gateway level (access all screatchpad results and raw results from slave devices) and a global level (access all scratchpad and raw datas total)
 *    Update images on main SIID page modbus device tab.
 *    Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
