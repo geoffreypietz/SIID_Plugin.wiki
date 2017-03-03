@@ -1,9 +1,9 @@
 
 * REQ-01: Operating Systems
 * REQ-02: Multiple Instances
-* REQ-03: Multiple “Functions”
-* REQ-04: Modbus Functionality
-* REQ-05: “Scratch-pad” Functionality
+* REQ-03: Multiple “Functions”    **DONE**
+* REQ-04: Modbus Functionality    **In Progress**
+* REQ-05: “Scratch-pad” Functionality    **In Progress**
 * REQ-06: BACnet Functionality
 * REQ-07: Restful API Functionality
 * REQ-08: Import & Export capabilities
