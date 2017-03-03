@@ -47,3 +47,11 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device
 *    connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.
 *    Add a poll action which uses the poll interval associated with the gateway? Think the plugin API has something built in that I can use. Make sure to do in a way that is compatible with other API implementation, maybe with a switch at action start to detect if the device is a modbus gateway/device.
+
+
+**Scratchpad**
+
+*    Scratchpad it's own section
+*    On main SIID page, new tab for "Add scratchpad rule"
+*    Click button on tab, makes a new row for the rule. Able to name the rule here, type in the rule functions (like MODBUS calculator sith $(DevId) and #(DevId) and whatever
+*    Each rule is a homeseer device that is otherwise invisible to the user, Gets picked up by the steward app. Need to coordinate with steward to see how this all lines up
