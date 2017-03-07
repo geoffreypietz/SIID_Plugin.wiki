@@ -24,11 +24,11 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 **Modbus**
 
 *    **UI and controlls**
-*    Add all modbus register datatypes (Design doc says should support ALL types, these are:
+*   ~~ Add all modbus register datatypes (Design doc says should support ALL types, these are:~~
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
 *    Scratchpad should have a device level, a gateway level (access all screatchpad results and raw results from slave devices) and a global level (access all scratchpad and raw datas total)
-*    Update images on main SIID page modbus device tab.
-*    Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.
+*    Update images on main SIID page modbus device tab. (status thumbnails)
+*    ~~Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.~~
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
 *    ~~Clean up UI, make sure all the UI elements update appropriately when changed~~
 *    Replace number input with a time-input. Poll interval not user friendly in current form (type in number of milliseconds). Either make my own time-input or use one of the less difficult Jquery ones
@@ -38,15 +38,19 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    ~~Figure out how to make the Test results display on the config tab live.~~
 *    ~~Change gateway device tab page so all options are there, but display or hide depending on selection of device type~~
 *    ~~Add a gateway selection selectbox to the device tab (rather than user type in the device ID), on selection, remove the device from the old gateway's devicelist if the old gateway exists and add it to the new gateway.  (also with this, do not delete orphaned devices when we delete the gateway, want to leave it open to add these orphaned devices to a different gateway)~~
-*    Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)
+*    ~~Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)~~
+*    Add modbus device graphics and associated statuses (independent from the returned value from modbus reads) such that we have (0 = unknown or no previous action (grey thing), 1 is previous action succeeded (green thing), 2 if timed out (yellow thing), red if failed (red thing, also show fail message, specific weird modbus error)
+*    Modbus devices should show up in event planner? IN the layout screen? (Homeseer things)
 
 *    **Backend and API**
+*    Option to expand string return from 4 registers (8 characters) to arbitrary number of registers via user input
 *    Seems like modbus polling is not just a ping. Seems also like it connects on the port and scans the registers for modbus devices from the device itself
-*    implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere
-*    Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own
-*    Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device
-*    connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.
-*    Add a poll action which uses the poll interval associated with the gateway? Think the plugin API has something built in that I can use. Make sure to do in a way that is compatible with other API implementation, maybe with a switch at action start to detect if the device is a modbus gateway/device.
+*    Add modbus write calls when user does an action on the device
+*    ~~implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere~~
+*    ~~Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own~~
+*    ~~Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device
+*    connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.~~
+*    ~~Add a poll action which uses the poll interval associated with the gateway? Think the plugin API has something built in that I can use. Make sure to do in a way that is compatible with other API implementation, maybe with a switch at action start to detect if the device is a modbus gateway/device.~~
 
 
 **Scratchpad**
@@ -55,3 +59,4 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    On main SIID page, new tab for "Add scratchpad rule"
 *    Click button on tab, makes a new row for the rule. Able to name the rule here, type in the rule functions (like MODBUS calculator sith $(DevId) and #(DevId) and whatever
 *    Each rule is a homeseer device that is otherwise invisible to the user, Gets picked up by the steward app. Need to coordinate with steward to see how this all lines up
+*   Need to ask how they want the accumulator to function (add every poll? add every day? delete every month? Write 0 to device after value is added to prevent adding multiple times? How is the data stored in our specific accumulator device and how are we naming it for steward integration)
