@@ -39,12 +39,12 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    ~~Change gateway device tab page so all options are there, but display or hide depending on selection of device type~~
 *    ~~Add a gateway selection selectbox to the device tab (rather than user type in the device ID), on selection, remove the device from the old gateway's devicelist if the old gateway exists and add it to the new gateway.  (also with this, do not delete orphaned devices when we delete the gateway, want to leave it open to add these orphaned devices to a different gateway)~~
 *    ~~Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)~~
-*    Add modbus device graphics and associated statuses (independent from the returned value from modbus reads) such that we have (0 = unknown or no previous action (grey thing), 1 is previous action succeeded (green thing), 2 if timed out (yellow thing), red if failed (red thing, also show fail message, specific weird modbus error)
+*    ~~Add modbus device graphics and associated statuses (independent from the returned value from modbus reads) such that we have (0 = unknown or no previous action (grey thing), 1 is previous action succeeded (green thing), 2 if timed out (yellow thing), red if failed (red thing, also show fail message, specific weird modbus error)~~
 *    Modbus devices should show up in event planner? IN the layout screen? (Homeseer things)
 
 *    **Backend and API**
 *    Option to expand string return from 4 registers (8 characters) to arbitrary number of registers via user input
-*    Seems like modbus polling is not just a ping. Seems also like it connects on the port and scans the registers for modbus devices from the device itself
+*    ~~Seems like modbus polling is not just a ping. Seems also like it connects on the port and scans the registers for modbus devices from the device itself~~
 *    Add modbus write calls when user does an action on the device
 *    ~~implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere~~
 *    ~~Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own~~
