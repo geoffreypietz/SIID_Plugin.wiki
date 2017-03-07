@@ -49,7 +49,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
 *    ~~implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere~~
 *    ~~Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own~~
 *    ~~Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device~~
-*    connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.~~
+*    ~~connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.~~
 *    ~~Add a poll action which uses the poll interval associated with the gateway? Think the plugin API has something built in that I can use. Make sure to do in a way that is compatible with other API implementation, maybe with a switch at action start to detect if the device is a modbus gateway/device.~~
 
 
