@@ -1,6 +1,8 @@
 SIID jobs task
 
-PROTOTYPE DUE THURSDAY 3/9/17 at 11:59 pm
+PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
+-Get SIID prototype in a zip file to extract to homeseer directory (include the placeholder image file) Already ready to go, demo is a demo, it's whatever it is. Just need to test the zip. More complete is better of course.
+
 
 **Main Plugin**
 *    Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv
