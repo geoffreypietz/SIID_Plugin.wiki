@@ -88,6 +88,7 @@
        * **Mod Device**
           *Assoc Gateway, Type, SlaveID, Regaddress ,ret type, signed, Calculator string, display string, readonly device
 *    Note there are things that we need (associated devices, buttons, associated images, other nonsense)  maybe export pickled device as a base64 string, not user vieweable but can be copied to other homeseers.  Maybe a csv with some nifty display information and then the actual object as base64, so can't change the devices from the csv but you can get a report on the devices...
+*    Note also that there are things associated with the device that are Not associated with the device (Homeseer VSP nd VGp are located somewhere else, Seems like any export/import will be partial. Maybe should assume some defaults and export only specific SIID information... Rebuild it to defaults on import)
 *    Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs
 
  
