@@ -78,12 +78,14 @@
 *    All devices will have some in common though:
     * **Things to Import COMMON**
      *Name, Floor, Room, Code, Address, StatusOnly, IsDimmage,HideDevice,DoNotLog,Voice Commands,Include in Pwer fail, UsePopup, Do Not Update time, User Access, Notes, (Anything in Config tab)
+    * Special Status conditions and actions (will need to make up a format for those)
     * **Things to autofill given that it is a SIID device**
         *Advanced tab stuff.  Extra store on a per type
     * **Things Device Specific**
        *  **Mod Gate**
+          *IP Port Poll Interval BigEnd ZeroBased Retries Timeout Delay Single or Multiple
        * **Mod Device**
-
+          *Assoc Gateway, Type, SlaveID, Regaddress ,ret type, signed, Calculator string, display string, readonly device
 
 *    Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs
 
