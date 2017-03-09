@@ -20,6 +20,7 @@
 
 
 **Modbus**
+*    Integrate with Poll device for status
 *    Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))
 *    modbus log and log to value don't do anything yet
 *    Modbus gateway write single or write multiple register radio button not doing anything, not sure what it's supposed to do anyway.
