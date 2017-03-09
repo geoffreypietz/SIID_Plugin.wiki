@@ -87,7 +87,7 @@
           *IP Port Poll Interval BigEnd ZeroBased Retries Timeout Delay Single or Multiple
        * **Mod Device**
           *Assoc Gateway, Type, SlaveID, Regaddress ,ret type, signed, Calculator string, display string, readonly device
-
+*    Note there are things that we need (associated devices, buttons, associated images, other nonsense)  maybe export pickled device as a base64 string, not user vieweable but can be copied to other homeseers.  Maybe a csv with some nifty display information and then the actual object as base64, so can't change the devices from the csv but you can get a report on the devices...
 *    Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs
 
  
