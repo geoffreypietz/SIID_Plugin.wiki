@@ -5,7 +5,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 
 
 **Main Plugin**
-*    modbus log and log to value don't do anything yet
+
 *    Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv
 *    Add licence algorithm / hash/whatever to generate valid licence and check if a licence is valid
 *    OR contact homeseer to have them do the licence and such through their store (Think I remember a link)
@@ -25,7 +25,8 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 
 
 **Modbus**
-
+*    modbus log and log to value don't do anything yet
+*    Modbus gateway write single or write multiple register radio button not doing anything, not sure what it's supposed to do anyway.
 *    **UI and controlls**
 *   ~~Add all modbus register datatypes (Design doc says should support ALL types, these are:~~
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
