@@ -73,6 +73,18 @@
 
 **REQ-08: Import & Export capabilities**
 *    import devices from CSV, and export to CSV
+*    Need to look for different columns depending on what sort of device
+*    Have ModGate, Mod Device, maybe Bacnet.  Each needs different things
+*    All devices will have some in common though:
+    * **Things to Import COMMON**
+     *Name, Floor, Room, Code, Address, StatusOnly, IsDimmage,HideDevice,DoNotLog,Voice Commands,Include in Pwer fail, UsePopup, Do Not Update time, User Access, Notes, (Anything in Config tab)
+    * **Things to autofill given that it is a SIID device**
+        *Advanced tab stuff.  Extra store on a per type
+    * **Things Device Specific**
+       *  **Mod Gate**
+       * **Mod Device**
+
+
 *    Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs
 
  
