@@ -62,3 +62,22 @@
 *    Click button on tab, makes a new row for the rule. Able to name the rule here, type in the rule functions (like MODBUS calculator sith $(DevId) and #(DevId) and whatever
 *    Each rule is a homeseer device that is otherwise invisible to the user, Gets picked up by the steward app. Need to coordinate with steward to see how this all lines up
 *   Need to ask how they want the accumulator to function (add every poll? add every day? delete every month? Write 0 to device after value is added to prevent adding multiple times? How is the data stored in our specific accumulator device and how are we naming it for steward integration)
+
+
+** REQ-01: Operating Systems**
+*    Needs to run on Linux, Heard just needs to compile it for some package, starts with M
+
+** REQ-02: Multiple Instances**
+*    Need to explore exactly what is wanted here.
+*    License through homeseer per instance. Need settings per instance, devices per inst acne? 
+
+** REQ-08: Import & Export capabilities**
+*    import devices from CSV, and export to CSV
+*    Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs
+
+ 
+
+** REQ-12: Axios will create a user guide that will be accessible from HomeSeer’s existing help function.**
+
+** REQ-13: Provide comments in the source code so that future Siemens development teams can make changes if necessary.**
+*    Need to organize the code better. Logic it up
