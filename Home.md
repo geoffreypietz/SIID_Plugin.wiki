@@ -5,6 +5,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 
 
 **Main Plugin**
+*    modbus log and log to value don't do anything yet
 *    Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv
 *    Add licence algorithm / hash/whatever to generate valid licence and check if a licence is valid
 *    OR contact homeseer to have them do the licence and such through their store (Think I remember a link)
@@ -53,6 +54,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 *    ~~Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device~~
 *    ~~connect the two sample devices, play with them with the free modbus viewers and editors, play with them with the existing modbus plugin. Make the SIID plugin interact with them correctly.~~
 *    ~~Add a poll action which uses the poll interval associated with the gateway? Think the plugin API has something built in that I can use. Make sure to do in a way that is compatible with other API implementation, maybe with a switch at action start to detect if the device is a modbus gateway/device.~~
+*    Make sure gateway zero-based and big-endian are working correctly
 
 
 **Scratchpad**
