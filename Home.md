@@ -29,7 +29,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 *   ~~Add all modbus register datatypes (Design doc says should support ALL types, these are:~~
 *    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
 *    Scratchpad should have a device level, a gateway level (access all screatchpad results and raw results from slave devices) and a global level (access all scratchpad and raw datas total)
-*    Update images on main SIID page modbus device tab. (status thumbnails)
+*    ~~Update images on main SIID page modbus device tab. (status thumbnails)~~ These are user defined thumbnails and they update when the user uploads them
 *    ~~Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.~~
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
 *    ~~Clean up UI, make sure all the UI elements update appropriately when changed~~
@@ -42,12 +42,12 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 *    ~~Add a gateway selection selectbox to the device tab (rather than user type in the device ID), on selection, remove the device from the old gateway's devicelist if the old gateway exists and add it to the new gateway.  (also with this, do not delete orphaned devices when we delete the gateway, want to leave it open to add these orphaned devices to a different gateway)~~
 *    ~~Add way to display incoming modbus data somewhere (maybe on device screen, may need UI hooks for that)~~
 *    ~~Add modbus device graphics and associated statuses (independent from the returned value from modbus reads) such that we have (0 = unknown or no previous action (grey thing), 1 is previous action succeeded (green thing), 2 if timed out (yellow thing), red if failed (red thing, also show fail message, specific weird modbus error)~~
-*    Modbus devices should show up in event planner? IN the layout screen? (Homeseer things)
+*    ~~Modbus devices should show up in event planner? IN the layout screen? (Homeseer things)~~ Get it for free by adding control actions to the devices
 
 *    **Backend and API**
 *    Option to expand string return from 4 registers (8 characters) to arbitrary number of registers via user input
 *    ~~Seems like modbus polling is not just a ping. Seems also like it connects on the port and scans the registers for modbus devices from the device itself~~
-*    Add modbus write calls when user does an action on the device
+*    ~~Add modbus write calls when user does an action on the device~~
 *    ~~implement scratchpad to read scratchpad string and do appropriate actions on incoming data before displaying them somewhere~~
 *    ~~Either add existing Modbus library (which hopefully has functions where you just give it the arguments harvested from the UI input page and it just works, or make my own~~
 *    ~~Make the "test device" button work, maybe it's just a TCIP ping at the gateway's device~~
