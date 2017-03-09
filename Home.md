@@ -1,8 +1,3 @@
-SIID jobs task
-
-PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
--Get SIID prototype in a zip file to extract to homeseer directory (include the placeholder image file) Already ready to go, demo is a demo, it's whatever it is. Just need to test the zip. More complete is better of course.
-
 
 **Main Plugin**
 
@@ -25,6 +20,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 
 
 **Modbus**
+*    Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))
 *    modbus log and log to value don't do anything yet
 *    Modbus gateway write single or write multiple register radio button not doing anything, not sure what it's supposed to do anyway.
 *    **UI and controlls**
@@ -61,6 +57,7 @@ PROTOTYPE DUE THURSDAY 3/9/17 at Before 10 am
 **Scratchpad**
 
 *    Scratchpad it's own section
+*    Per SIID instance (or maybe 1 total for all SIID instances) have a "Report" device to which all rules write their results, (stored in the Plugin specifc datastore maybe? something that steward can parse)
 *    On main SIID page, new tab for "Add scratchpad rule"
 *    Click button on tab, makes a new row for the rule. Able to name the rule here, type in the rule functions (like MODBUS calculator sith $(DevId) and #(DevId) and whatever
 *    Each rule is a homeseer device that is otherwise invisible to the user, Gets picked up by the steward app. Need to coordinate with steward to see how this all lines up
