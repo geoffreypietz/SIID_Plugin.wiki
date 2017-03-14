@@ -20,7 +20,7 @@
 
 
 **Modbus**
-*    Add sanity check to poll interval (deleting the number, imediately updates the gatway with 0 time, and tries to poll it infinite times per second. So do let that happen, manybe minimum polling interval of 10 seconds, wait 30 before first poll or something)
+*    ~~Add sanity check to poll interval (deleting the number, imediately updates the gatway with 0 time, and tries to poll it infinite times per second. So do let that happen, maybe minimum polling interval of 10 seconds, wait 30 before first poll or something)~~
 *    Integrate with Poll device for status
 *    Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))
 *    modbus log and log to value don't do anything yet
