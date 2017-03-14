@@ -20,6 +20,7 @@
 
 
 **Modbus**
+*    Add sanity check to poll interval (deleting the number, imediately updates the gatway with 0 time, and tries to poll it infinite times per second. So do let that happen, manybe minimum polling interval of 10 seconds, wait 30 before first poll or something)
 *    Integrate with Poll device for status
 *    Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))
 *    modbus log and log to value don't do anything yet
@@ -73,6 +74,8 @@
 *    License through homeseer per instance. Need settings per instance, devices per inst acne? 
 
 **REQ-08: Import & Export capabilities**
+*    Need to debug why imported modbus devices not showing up as associated to gateways, maybe not fixing ref ID mapping.
+*    Need to test working modbus devices, see if polling on imported devices works as intended like on exported devices.
 *    import devices from CSV, and export to CSV
 *    Need to look for different columns depending on what sort of device
 *    Have ModGate, Mod Device, maybe Bacnet.  Each needs different things
