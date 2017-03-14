@@ -79,17 +79,17 @@
 *    ~~import devices from CSV, and export to CSV~~
 *    Need to look for different columns depending on what sort of device
 *    ~~Have ModGate, Mod Device,~~ maybe Bacnet.  Each needs different things
-*    ~~All devices will have some in common though:
-    * **Things to Import COMMON**
-     *Name, Floor, Room, Code, Address, StatusOnly, IsDimmage,HideDevice,DoNotLog,Voice Commands,Include in Pwer fail, UsePopup, Do Not Update time, User Access, Notes, (Anything in Config tab)
-    * Special Status conditions and actions (will need to make up a format for those)
-    * **Things to autofill given that it is a SIID device**
-        *Advanced tab stuff.  Extra store on a per type
-    * **Things Device Specific**
-       *  **Mod Gate**
-          *IP Port Poll Interval BigEnd ZeroBased Retries Timeout Delay Single or Multiple
-       * **Mod Device**
-          *Assoc Gateway, Type, SlaveID, Regaddress ,ret type, signed, Calculator string, display string, readonly device~~
+*    ~~All devices will have some in common though:~~
+    * ~~**Things to Import COMMON**~~
+     *~~Name, Floor, Room, Code, Address, StatusOnly, IsDimmage,HideDevice,DoNotLog,Voice Commands,Include in Pwer fail, UsePopup, Do Not Update time, User Access, Notes, (Anything in Config tab)~~
+    * ~~Special Status conditions and actions (will need to make up a format for those)~`
+    * ~~**Things to autofill given that it is a SIID device**~~
+        ~~*Advanced tab stuff.  Extra store on a per type~~
+    * ~~**Things Device Specific**~~
+       *  ~~**Mod Gate**~~
+          ~~*IP Port Poll Interval BigEnd ZeroBased Retries Timeout Delay Single or Multiple~~
+      ~~* **Mod Device**~~
+          ~~*Assoc Gateway, Type, SlaveID, Regaddress ,ret type, signed, Calculator string, display string, readonly device~~
 *    Note there are things that we need (associated devices, buttons, associated images, other nonsense)  maybe export pickled device as a base64 string, not user vieweable but can be copied to other homeseers.  Maybe a csv with some nifty display information and then the actual object as base64, so can't change the devices from the csv but you can get a report on the devices...
 *    Note also that there are things associated with the device that are Not associated with the device (Homeseer VSP nd VGp are located somewhere else, Seems like any export/import will be partial. Maybe should assume some defaults and export only specific SIID information... Rebuild it to defaults on import)
 *   ~~Change SIID page layout so universal functions (Import export Scratchpad) live above the API tabs~~
