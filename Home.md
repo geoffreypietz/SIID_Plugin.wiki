@@ -72,6 +72,7 @@
 **REQ-02: Multiple Instances**
 *    Need to explore exactly what is wanted here.
 *    License through homeseer per instance. Need settings per instance, devices per inst acne? 
+*    **NOTE SEEMS LIKE THIS DOESN'T WORK LIKE IT'S ASSUMED IT WILL IN THE DOCS. MAYBE DON'T DO THIS. CHECK WITH TEAM TO SEE WHY THEY WANT THIS AT ALL**
 
 **REQ-08: Import & Export capabilities**
 *    ~~Need to debug why imported modbus devices not showing up as associated to gateways, maybe not fixing ref ID mapping.~~
