@@ -1,6 +1,6 @@
 
 * REQ-01: Operating Systems
-* REQ-02: Multiple Instances     **ON HOLD PENDING MEETING**
+* REQ-02: Multiple Instances     **DONE DONE DONE (Modbus)**
 * REQ-03: Multiple “Functions”    **MODBUS PART DONE**
 * REQ-04: Modbus Functionality    **DONE PENDING TWEAKS AND TESTING**
 * REQ-05: “Scratch-pad” Functionality    **In Progress**
