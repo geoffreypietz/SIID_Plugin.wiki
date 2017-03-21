@@ -1,17 +1,17 @@
 
 **Main Plugin**
 
-*    Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv
+*    ~~Req-08 Import and export. Build devices from importing a CSV, and export the devices in a csv~~
 *    Add licence algorithm / hash/whatever to generate valid licence and check if a licence is valid
 *    OR contact homeseer to have them do the licence and such through their store (Think I remember a link)
 *    Add a global scratchpad interface, able to take raw or scratchpad values from any associated devices and do math on them
 *    Speak to Kevin about what is required to allow the app to access these data values and scratchpad values (Possibly making 2 new devices per existing device (raw and scratchpad) whose values are these raw or processed data. May also involve making a device to hold the accumulator thing
 *    Test and confirm plugin works on Linux even with whatever extra libraries we're adding
 *    Build plugin main parts of the plugin (Change lots from the example plugin code)
-*    Add support for multiple instances (licence, instance specific settings, instance specific device list)
-*    Store list of plugin associated devices with plugin
+*    ~~Add support for multiple instances (licence, instance specific settings, instance specific device list)~~
+*    ~~Store list of plugin associated devices with plugin~~
 *    Add SIID graphics
-*    Answer question: Do we want to be able to have multiple instances of the plugin with same API selected? should they be able to see all the devices of that API or should devices be linked to the instance (so modbus plugin 1 sees only devices made by that plugin and not devices made by modbus plugin 2)?
+*    ~~Answer question: Do we want to be able to have multiple instances of the plugin with same API selected? should they be able to see all the devices of that API or should devices be linked to the instance (so modbus plugin 1 sees only devices made by that plugin and not devices made by modbus plugin 2)?~~**Made it so devices are instance specific though can export from one instance to another**
 
 *   Scratchpad convention: $(DeviceID) so $(155) for device 155 is the RawValue of device 155 (raw value is stored in the SIIDKey query string of the Plugin Extra data under the key "RawValue"
 *    And #(DeviceID) is Processed value, able to chain together scratchpads
@@ -22,13 +22,13 @@
 **Modbus**
 *    ~~Add sanity check to poll interval (deleting the number, imediately updates the gatway with 0 time, and tries to poll it infinite times per second. So do let that happen, maybe minimum polling interval of 10 seconds, wait 30 before first poll or something)~~
 *    Integrate with Poll device for status
-*    Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))
+*   ~~Discovering modbus devices should make the device point to this plugin (OR maybe not, and just discover devices that point to the correct plugin (THIS ONE))~~
 *    modbus log and log to value don't do anything yet
 *    Modbus gateway write single or write multiple register radio button not doing anything, not sure what it's supposed to do anyway.
 *    **UI and controlls**
 *   ~~Add all modbus register datatypes (Design doc says should support ALL types, these are:~~
-*    add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)
-*    Scratchpad should have a device level, a gateway level (access all screatchpad results and raw results from slave devices) and a global level (access all scratchpad and raw datas total)
+*    ~~add buttons next to scratchpad and string format opening help boxes explaining how they work (placeholder until I figure out how they work)~~
+*    ~~Scratchpad should have a device level, a gateway level (access all screatchpad results and raw results from slave devices) and a global level (access all scratchpad and raw datas total)~~
 *    ~~Update images on main SIID page modbus device tab. (status thumbnails)~~ These are user defined thumbnails and they update when the user uploads them
 *    ~~Device control should show up in the main device page. Isn't now for some reason. could be because of MISC info or other settings on the advanced page.~~
 *    ~~**In Progress** Complete graphics and status tab like in Modbus plugin~~
@@ -70,9 +70,9 @@
 *    Needs to run on Linux, Heard just needs to compile it for some package, starts with M
 
 **REQ-02: Multiple Instances**
-*    Need to explore exactly what is wanted here.
+*    ~~Need to explore exactly what is wanted here.~~
 *    License through homeseer per instance. Need settings per instance, devices per inst acne? 
-*    **NOTE SEEMS LIKE THIS DOESN'T WORK LIKE IT'S ASSUMED IT WILL IN THE DOCS. MAYBE DON'T DO THIS. CHECK WITH TEAM TO SEE WHY THEY WANT THIS AT ALL**
+*    ~~**NOTE SEEMS LIKE THIS DOESN'T WORK LIKE IT'S ASSUMED IT WILL IN THE DOCS. MAYBE DON'T DO THIS. CHECK WITH TEAM TO SEE WHY THEY WANT THIS AT ALL**~~
 
 **REQ-08: Import & Export capabilities**
 *    ~~Need to debug why imported modbus devices not showing up as associated to gateways, maybe not fixing ref ID mapping.~~
