@@ -72,6 +72,10 @@ SIID Tiers (3 tiers with boundaries based on AWC or Lotsize), each tier needs an
 SIID AWC: Negative number less than -10 (negate, subtract 10) No hardcoded upper range
 SIID LotSize: - Either AWC or LOTSIZE depending on indooor/outdoor, can use the same range for setting
 
-
+In SIID these are stored as follows:
+Rate is "RateValue"
+Fixed Cost is "FixedCost"
+Tier 1 rate is "Rate_Tier_1"
+Tier 2 rate is "Rate_Tier_2"
 
 
