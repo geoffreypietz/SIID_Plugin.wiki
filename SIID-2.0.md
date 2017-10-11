@@ -49,3 +49,29 @@ SIID CHANGES
 
 STEWARD CHANGES
 2.1: Add waste water tile, (just like a water meter) add way to edit fixed cost
+
+Notes
+*********************************************************************
+
+Steward Command range:
+
+
+Note rates are always positive, negation may happen in SIID scratchpad rules or in the solar panel page.
+Note, querystring '+' is being messed up on linux, may need to make the switch to json
+		
+for all accumulators:					 float/double value
+	SIID reset accumulator: 			  -1
+	SIID set day of monthly reset:			   integer between 0 and 28
+	SIID set rate (units per dollar):		   float between 200 and 1000 (subtract 200 round to 4 decimal places), rate range between 0 and 800
+	SIID fixed cost: Between 1000 and 2000 (subtract 1000 round to 4 decmil, range from 0 to 1000)
+For indoor/outdoor water:
+SIID Tiers (3 tiers with boundaries based on AWC or Lotsize), each tier needs an editable rate.
+		Tier 1 rate between 2000 and 3000 (subtract 2000, round to 4 decmil, range 0 to 1000)
+		Tier 2 rate between 3000 and 4000 (subtract 3000, round to 4 decmil, range 0 to 1000)
+		Tier 3 rate between 4000 and 5000 (subtract 4000, round to 4 decmil, range 0 to 1000)
+SIID AWC: Negative number less than -10 (negate, subtract 10) No hardcoded upper range
+SIID LotSize: - Either AWC or LOTSIZE depending on indooor/outdoor, can use the same range for setting
+
+
+
+
