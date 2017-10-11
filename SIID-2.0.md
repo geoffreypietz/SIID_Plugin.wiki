@@ -1,0 +1,51 @@
+SIID
+
+Add tile display estimated cost of waste water usage  16 hours
+Tile includes positioning and behavior
+Info requires estimation equation / research/ trial and error tweaks
+Need tial graphic (Allison add to estimate)
+STEWARD edut fuces cist associated with each utility type and have that fee added to the estimated monthly total on the summary tile 8 hours
+New edit window
+New edit button
+New icon?
+Icons/buttons positioning
+Specific rules, 1 fixed for gas, 1 per meter for electric, 1 for water meters and 1 for wastewater estimation
+Tiered billing for water meters 20 hours
+"The STEWARD system needs to allow the user to input lot size so outdoor tiered is done correctly and allow user to input their Average Winter Consumption to determine their indoor tiers 
+By the requirments this needs to be done in SIID. Will need to be able to parse commands to extract lot size and useage
+
+
+Requirments:
+
+REQ-1.01 – That is correct. We will configure a new scratchpad rule in the SIID plug-in to account for the Waste Water tile and STEWARD can pull it in just like the other meters.
+ 
+REQ-3.01 – The display tiles will remain the same with the Monthly, Hourly & Real Time usage. There is no need to display usage per tier – only the rate for each tier inside the settings for that meter.
+
+
+REQ-1.01:Add  a waste water tile 8 hours
+	1-Would need to add a scratchpad rule in SIID to store the rate and editable fixed cost
+	2- would need to do some specific math on the STEWARD side to combine this with indoor meter usage data
+	3- Need icon for this tile 
+
+REQ-2.01 - 2.05: Editable fixed costs to all meters: 10 hours
+	-Add new field to the scratchpad rules
+	-Add new command range to edit this field
+	-In Steward add a button to edit this field
+	-In Steward add logic to use this value in the summary tiles, slight differences for each meter type
+
+
+Req - 3.01 - 3.02: Tiered rates for water metering 30 hours
+	-Add 2 new fields to scratchpad rules (AWC and LotSize)  
+	-Add 2 new commands ranges for these
+	-Add way to recalculate AWC based on usage in December, January, February
+	-Add way to store usage by month (To SIID?)
+	-Add tiered system stuff to SIID
+	-Add budget to STEWARD, Budget is related to lotsize and  each updates the other based on a known table so only need to keep one value
+	-
+
+SIID CHANGES
+2.1: Add waste water tile (Establish SIId convention, allow SIID scratchpad rule to store "Fixed Cost" and allow this to be changed by json command. The useage calulation done on SIID side
+
+
+STEWARD CHANGES
+2.1: Add waste water tile, (just like a water meter) add way to edit fixed cost
