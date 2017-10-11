@@ -23,7 +23,7 @@ REQ-3.01 – The display tiles will remain the same with the Monthly, Hourly & R
 
 
 REQ-1.01:Add  a waste water tile 8 hours
-	1-Would need to add a scratchpad rule in SIID to store the rate and editable fixed cost
+	*1-Would need to add a scratchpad rule in SIID to store the rate and editable fixed cost*
 	2- would need to do some specific math on the STEWARD side to combine this with indoor meter usage data
 	3- Need icon for this tile 
 
@@ -75,7 +75,7 @@ SIID LotSize: - Either AWC or LOTSIZE depending on indooor/outdoor, can use the 
 In SIID these are stored as follows:
 Rate is "RateValue"
 Fixed Cost is "FixedCost"
-Tier 1 rate is "Rate_Tier_1"
-Tier 2 rate is "Rate_Tier_2"
-
-
+Tier 1 rate is "RateTier1"
+Tier 2 rate is "RateTier2"
+Tier 3 rate is "RateTier3"
+AWC or Lot Size is a single value "AWCOrLot", parsed in Steward depending on if its indoor water or outdoor water
