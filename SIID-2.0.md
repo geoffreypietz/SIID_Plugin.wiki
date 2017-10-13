@@ -63,7 +63,7 @@ for all accumulators:					 float/double value
 	SIID reset accumulator: 			  -1
 	SIID set day of monthly reset:			   integer between 0 and 28
 	SIID set rate (units per dollar):		   float between 200 and 1000 (subtract 200 round to 4 decimal places), rate range between 0 and 800
-	SIID fixed cost: Between 1000 and 2000 (subtract 1000 round to 4 decmil, range from 0 to 1000)
+	SIID fixed cost: Between 1000 and 2000 (subtract 1000 round to 4 decmil, range from 0 to 1000) not inclusive of 1000, 
 For indoor/outdoor water:
 SIID Tiers (3 tiers with boundaries based on AWC or Lotsize), each tier needs an editable rate.
 		Tier 1 rate between 2000 and 3000 (subtract 2000, round to 4 decmil, range 0 to 1000)
@@ -79,3 +79,22 @@ Tier 1 rate is "RateTier1"
 Tier 2 rate is "RateTier2"
 Tier 3 rate is "RateTier3"
 AWC or Lot Size is a single value "AWCOrLot", parsed in Steward depending on if its indoor water or outdoor water
+
+
+TO DO:
+
+Edit SIID to import export these new stuffs
+Edit SIID so the command range is large enough
+
+**REC 1: Add waste water tile: Just need to add usage calculation (though could do that right now in the scratchpad rule string) **
+
+**Add fixed costs to all meters: Need to have the change cost spread through meters of the same type in STEWARD, careful that wastewater is not in the same category as water in ** 
+
+**Tiered water Rates**
+-Add Average Winter Consumption to the Edit Meter Date for indoor water (Display units as Gal/Month)
+-Add Tierd rate calculation (IN SIID)
+-Add Tier rate editors to the Edit Meter Data for indoor and outdoor
+-Maybe add indicator to Water meter card that we are in Tier 2 rates (or something)
+
+--Add Lot Size editable field for outdoor meter
+-Add Budget, figure that nonsense out
